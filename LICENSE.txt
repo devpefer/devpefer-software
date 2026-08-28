@@ -1,12 +1,12 @@
 LICENCIA PROPIETARIA DE DEVPEFER SOFTWARE
 
-Copyright © 2026 [TITULAR LEGAL].
+Copyright © 2026 Jorge Pérez Fernández.
 Todos los derechos reservados.
 
 1. TITULARIDAD
 
 Este repositorio, su documentación, sus elementos gráficos y los archivos
-binarios distribuidos mediante sus publicaciones pertenecen a [TITULAR LEGAL],
+binarios distribuidos mediante sus publicaciones pertenecen a Jorge Pérez Fernández,
 que opera bajo el nombre Devpefer, salvo que se indique expresamente otra
 titularidad.
 
@@ -29,7 +29,7 @@ y utilizar las aplicaciones conforme al Acuerdo de licencia de usuario final
 
 No se permite redistribuir, alojar en otros servidores, vender, sublicenciar,
 empaquetar o presentar como propios los instaladores o archivos publicados sin
-autorización previa y por escrito de [TITULAR LEGAL].
+autorización previa y por escrito de Jorge Pérez Fernández.
 
 5. MARCAS E IDENTIDAD
 
