@@ -1,0 +1,54 @@
+LICENCIA PROPIETARIA DE DEVPEFER SOFTWARE
+
+Copyright © 2026 [TITULAR LEGAL].
+Todos los derechos reservados.
+
+1. TITULARIDAD
+
+Este repositorio, su documentación, sus elementos gráficos y los archivos
+binarios distribuidos mediante sus publicaciones pertenecen a [TITULAR LEGAL],
+que opera bajo el nombre Devpefer, salvo que se indique expresamente otra
+titularidad.
+
+2. AUSENCIA DE LICENCIA DE CÓDIGO ABIERTO
+
+Este repositorio no se distribuye bajo una licencia de código abierto.
+
+La publicación de este repositorio en GitHub no concede ninguna licencia para
+copiar, modificar, transformar, compilar, redistribuir, sublicenciar, vender o
+crear obras derivadas de sus contenidos, excepto por los permisos técnicos
+necesarios para utilizar GitHub conforme a sus términos de servicio.
+
+3. DESCARGA Y UTILIZACIÓN DEL SOFTWARE
+
+Se permite descargar los instaladores oficiales exclusivamente para instalar
+y utilizar las aplicaciones conforme al Acuerdo de licencia de usuario final
+(EULA) incluido en este repositorio o con cada aplicación.
+
+4. REDISTRIBUCIÓN
+
+No se permite redistribuir, alojar en otros servidores, vender, sublicenciar,
+empaquetar o presentar como propios los instaladores o archivos publicados sin
+autorización previa y por escrito de [TITULAR LEGAL].
+
+5. MARCAS E IDENTIDAD
+
+Devpefer, sus logotipos, nombres de aplicaciones, diseños y otros elementos
+identificativos no pueden utilizarse de forma que implique una asociación,
+autorización o respaldo inexistente.
+
+6. COMPONENTES DE TERCEROS
+
+Las aplicaciones pueden incluir componentes de terceros sujetos a sus propias
+licencias. Cuando corresponda, dichas licencias prevalecerán exclusivamente
+sobre los componentes a los que resulten aplicables.
+
+7. LEGISLACIÓN APLICABLE
+
+Nada de lo establecido en esta licencia pretende limitar los derechos que la
+legislación aplicable reconozca con carácter obligatorio a los usuarios.
+
+Para cualquier autorización adicional, contacta con:
+
+devpefer@devpefer.com
+https://devpefer.com
