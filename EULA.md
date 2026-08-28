@@ -3,7 +3,7 @@
 **Versión del acuerdo:** 1.0  
 **Fecha de entrada en vigor:** 28 de agosto de 2026
 
-Este Acuerdo de licencia de usuario final, en adelante el «Acuerdo», regula la descarga, instalación y utilización de las aplicaciones publicadas por **[TITULAR LEGAL]**, que opera bajo el nombre **Devpefer**, en adelante el «Licenciante».
+Este Acuerdo de licencia de usuario final, en adelante el «Acuerdo», regula la descarga, instalación y utilización de las aplicaciones publicadas por **Jorge Pérez Fernández**, que opera bajo el nombre **Devpefer**, en adelante el «Licenciante».
 
 Al descargar, instalar o utilizar una aplicación de Devpefer, aceptas quedar vinculado por este Acuerdo. Si no estás de acuerdo con sus términos, no descargues, instales ni utilices el software.
 
@@ -144,7 +144,7 @@ En caso de conflicto, las condiciones específicas de la aplicación prevalecer�
 
 ## 16. Contacto
 
-**Titular:** [TITULAR LEGAL]  
+**Titular:** Jorge Pérez Fernández  
 **Nombre comercial:** Devpefer  
 **Web:** https://devpefer.com  
 **Correo:** devpefer@devpefer.com  
